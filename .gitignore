@@ -1,0 +1,75 @@
+# --- OS ---
+.DS_Store
+Thumbs.db
+"hello"
+# --- Editor/IDE ---
+.vscode/
+.idea/
+*.swp
+
+# --- Dependencies ---
+node_modules/
+.pnp/
+.pnp.cjs
+.pnpm-store/
+
+# --- Env & secrets ---
+.env
+.env.*
+!.env.example
+
+# --- Logs & debug ---
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# --- Builds / Bundlers ---
+dist/
+build/
+out/
+.cache/
+.parcel-cache/
+.turbo/
+.next/
+.nuxt/
+.svelte-kit/
+.storybook/out/
+coverage/
+*.tsbuildinfo
+
+# --- Package managers cache ---
+.npm/
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
+
+# --- Databases / SQLite ---
+*.sqlite
+*.sqlite3
+*.db
+*.db-wal
+*.db-shm
+app.db
+/data/**/*.db
+
+# --- Framework hosts ---
+.vercel/
+.netlify/
+
+# --- Docker (optional) ---
+docker-data/
+.docker/
+
+# --- Misc ---
+.eslintcache
+.stylelintcache
+*.local
+tmp/
+temp/
