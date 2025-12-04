@@ -1,0 +1,12 @@
+.formbox{
+    background-color: antiquewhite;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem;
+}
+
+.oprette{
+    justify-content: space-between;
+}

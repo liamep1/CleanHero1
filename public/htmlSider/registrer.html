@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registrering</title>
+    <link rel="stylesheet" href="../css/registrer.css">
+    <script src="../js/registrer.js" defer></script>
+</head>
+<body>
+    <form id="signupForm">
+        <label for="brukernavn">Brukernavn</label>
+        <input type="text" id="brukernavn" name="brukernavn" placeholder="brukernavn..." required>
+    
+        <label for="passord">Passord</label>
+        <input type="password" id="passord" name="passord" placeholder="passord..." required>
+
+        <label for="bekraft">Bekreft passord</label>
+        <input type="password" id="bekraft" name="bekraft" placeholder="bekreft passord..." required>
+
+        <div class="avatar-velger">
+            <label>Velg avatar</label>
+            <div class="avatar-liste">
+                <img src="../avatarerIMG/avatar1.png"  data-avatar="avatar1.png"  class="avatar-valg">
+                <img src="../avatarerIMG/avatar2.png"  data-avatar="avatar2.png"  class="avatar-valg">
+                <img src="../avatarerIMG/avatar3.png"  data-avatar="avatar3.png"  class="avatar-valg">
+                <img src="../avatarerIMG/avatar4.png"  data-avatar="avatar4.png"  class="avatar-valg">
+                <img src="../avatarerIMG/avatar5.png"  data-avatar="avatar5.png"  class="avatar-valg">
+                <img src="../avatarerIMG/avatar6.png"  data-avatar="avatar6.png"  class="avatar-valg">
+                <img src="../avatarerIMG/avatar7.png"  data-avatar="avatar7.png"  class="avatar-valg">
+                <img src="../avatarerIMG/avatar8.png"  data-avatar="avatar8.png"  class="avatar-valg">
+                <img src="../avatarerIMG/avatar9.png"  data-avatar="avatar9.png"  class="avatar-valg">
+                <img src="../avatarerIMG/avatar10.png" data-avatar="avatar10.png" class="avatar-valg">
+                <img src="../avatarerIMG/avatar11.png" data-avatar="avatar11.png" class="avatar-valg">
+                <img src="../avatarerIMG/avatar12.png" data-avatar="avatar12.png" class="avatar-valg">
+                <img src="../avatarerIMG/avatar13.png" data-avatar="avatar13.png" class="avatar-valg">
+            </div>
+        </div>
+
+        <button type="submit">Opprett konto</button>
+        <p><a href="../htmlSider/login.html">Allerede bruker? Logg inn</a></p>
+    </form>
+</body>
+</html>

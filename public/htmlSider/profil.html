@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clean Hero - Profil</title>
+    <link rel="stylesheet" href="../css/felles.css">
+    <link rel="stylesheet" href="../css/nav.css">
+    <link rel="stylesheet" href="../css/profil.css">
+    <script src="../js/login.js" defer></script>
+    <script src="../js/profil.js" defer></script>
+</head>
+<body>
+
+<nav>
+  <div class="nav-links">
+      <a href="/hjem">Hjem</a>
+      <a href="/oppgaver">Oppgaver</a>
+      <a href="/leaderboard">Leaderboard</a>
+      <a href="/oppretteOppgave">+</a>
+      <a href="/profil" class="active">Profil</a>
+      <span class="nav-indicator"></span>
+  </div>
+</nav>
+
+<div class="profil-kort">
+    <div class="profilbilde-container">
+      <img id="profilbilde" src="../avatarerIMG/avatar1.png" alt="Profilbilde">
+    </div>
+  
+    <div class="profil-info">
+      <p><strong>Brukernavn:</strong> <span id="profilBrukernavn">Laster...</span></p>
+      <p><strong>Rolle:</strong> <span id="profilRolle">Laster...</span></p>
+      <p><strong>Gruppe:</strong> <span id="profilGruppe">Laster...</span></p>
+      <p><strong>Oppgaver løst:</strong> <span id="profilOppgaver">0</span></p>
+    </div>
+</div>
+
+<div class="oppgave-seksjon">
+    <h2>Mine oppgaver</h2>
+    <div id="oppgaveHistorikk"></div>
+</div>
+
+<p id="loggetInn">Du er ikke logget inn</p>
+<button id="logoutBtn">Logg ut</button>
+      
+</body>
+</html>

@@ -1,0 +1,15 @@
+#cleanHero{
+    width: 320px;
+    height: auto;
+}
+
+#resultatOppgaver{
+    background-color: rgba(185, 233, 95, 0.285);
+    padding: 2rem;
+    border-radius: 1rem;
+    
+}
+
+p{
+    background-color: rgb(237, 247, 219);
+}

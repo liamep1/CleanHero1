@@ -1,0 +1,30 @@
+.content {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.profil-kort {
+    display: flex;
+    gap: 20px;
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.08);
+    align-items: center;
+    margin-top: 20px;
+}
+
+.profilbilde-container img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.profil-info p {
+    margin: 4px 0;
+}
+
+
+  
