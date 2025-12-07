@@ -18,7 +18,7 @@
 
 
 .nav-links a:hover {
-    background-color: rgb(237, 247, 219);
+    background-color: rgb(238, 247, 222);
     border-color: black;
     color: black;
    
@@ -28,10 +28,9 @@
 .nav-links a.active {
     background-color: rgb(230, 255, 182);
     border-color: rgb(0, 0, 0);
+     background-color: rgb(215, 247, 160);
+    border-color: black;
     color: black;
-    border-radius: 3rem;
-    border-top: 1px solid rgba(255, 255, 255, 0);
-    border-bottom: 1px solid rgba(255, 255, 255, 0);
 }
 
 

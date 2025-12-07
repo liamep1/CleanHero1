@@ -1,15 +1,32 @@
-#cleanHero{
-    width: 320px;
-    height: auto;
+.logo-bilde {
+    position: absolute;
+    top: 10px;
+    left: 4px;
+    max-width: 260px;
+    filter: drop-shadow(0 5px 12px rgba(0, 0, 0, 0.12));
 }
 
-#resultatOppgaver{
-    background-color: rgba(185, 233, 95, 0.285);
-    padding: 2rem;
-    border-radius: 1rem;
-    
+#resultatOppgaver {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin: 30px 20px;
 }
 
-p{
-    background-color: rgb(237, 247, 219);
+#resultatOppgaver p {
+    background: #e7f7cf;
+    padding: 5rem 6rem;
+    border-radius: 16px;
+    border-left: 5px solid #a6d96c;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    font-size: 14px;
+    transition: 0.2s ease;
+}
+
+#resultatOppgaver p:hover {
+    background: #f4ffd8;
+    transform: translateY(-3px);
+}
+
+p {
 }

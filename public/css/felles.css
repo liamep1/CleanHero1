@@ -1,11 +1,16 @@
+html {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+}
+
 .content {
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
 }
-
-
-
-
-

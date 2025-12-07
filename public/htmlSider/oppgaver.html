@@ -1,40 +1,36 @@
 <!DOCTYPE html>
 <html lang="no">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Clean Hero - Oppgaver</title>
-    <link rel="stylesheet" href="../css/felles.css">
-    <link rel="stylesheet" href="../css/oppgaver.css">
-    <link rel="stylesheet" href="../css/nav.css">
-    <script defer src="../js/app.js"></script>
-</head>
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Clean Hero - Oppgaver</title>
+        <link rel="stylesheet" href="../css/felles.css" />
+        <link rel="stylesheet" href="../css/oppgaver.css" />
+        <link rel="stylesheet" href="../css/nav.css" />
+        <script defer src="../js/app.js"></script>
+    </head>
 
-<body>
+    <body>
+        <nav>
+            <div class="nav-links">
+                <a href="/hjem">Hjem</a>
+                <a href="/oppgaver" class="active">Oppgaver</a>
+                <a href="/leaderboard">Leaderboard</a>
+                <a href="/oppretteOppgave">+</a>
+                <a href="/profil">Profil</a>
+                <span class="nav-indicator"></span>
+            </div>
+        </nav>
 
-<nav>
-    <div class="nav-links">
-        <a href="/hjem">Hjem</a>
-        <a href="/oppgaver" class="active">Oppgaver</a>
-        <a href="/leaderboard">Leaderboard</a>
-        <a href="/oppretteOppgave">+</a>
-        <a href="/profil">Profil</a>
-        <span class="nav-indicator"></span>
-    </div>
-</nav>
+        <!-- <img src="../logoIMG/cleanHero.png" class="logo-bilde" alt="Clean Hero logo" id="cleanHero"> -->
 
-<img src="../logoIMG/cleanHero.png" class="logo-bilde" alt="Clean Hero logo" id="cleanHero">
+        <div class="content">
+            <div class="linje-tekst">
+                <h1>Oppgaver</h1>
+                <p>Liste under</p>
+            </div>
 
-<div class="content">
-
-    <div class="linje-tekst">
-        <h1>Oppgaver</h1>
-        <p>Liste under</p>
-    </div>
-
-    <div id="resultatOppgaver"></div>
-
-</div>
-
-</body>
+            <div id="resultatOppgaver"></div>
+        </div>
+    </body>
 </html>
